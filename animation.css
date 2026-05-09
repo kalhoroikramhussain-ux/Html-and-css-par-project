@@ -1,0 +1,59 @@
+ body{
+
+            margin: 0;
+            padding: 0;
+              display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+      flex-direction: column;
+      color: chartreuse;
+
+        }
+        .heading{
+    
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+      flex-direction: column;
+
+
+ 
+        }
+        .Animationbox{
+          margin: 0;
+        }
+        .card{
+            width: 100px;
+        height: 100px;
+        border-radius: 10px;
+        margin: 15px;
+        border: 14px solid yellowgreen;
+        background: linear-gradient(14px dotted orange green yellow);
+        animation-name: card;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-direction:alternate-reverse ;
+        animation-timing-function: ease-in-out;
+        animation-delay: 4s;
+        }
+        @keyframes card {
+            0%{
+                transform:translateX(0) rotate(0deg);
+            }
+             25%{
+            transform:translateX(250px) rotate(90deg);
+            }
+             50%{
+                transform:translateY(250px) rotate(180deg);
+            
+            }
+             75%{
+                transform:translateX(-250px) rotate(270deg);
+            
+            } 
+             100%{
+            transform:translateX(0) rotate(360deg);
+            }
+            
+        }

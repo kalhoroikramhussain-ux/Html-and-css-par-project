@@ -1,0 +1,120 @@
+  body{
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: darkblue;
+            flex-direction:column;
+            background-color: rgb(110, 39, 202);
+        }
+        .heading{
+            margin: 14px;
+            padding: 16px;
+        }
+        .box{
+            margin: 15px;
+            padding: 13px;
+            background: linear-gradient(19px solid yellow green);
+            color: black;
+        }
+
+        .card1{
+            margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px blue orange);
+            font-size: 30px;
+            font-weight: bolder;
+            font-weight: 300px;
+            transition: height width;
+            transition: 10s ease-out infinite ;
+
+        }
+        .card2{
+            margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px rgb(30, 175, 73) rgb(201, 138, 22));
+            font-size: 30px;
+            font-weight: bolder;
+            transition: height width;
+             transition: 10s ease-out infinite;
+        }
+        .card3{
+              margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px rgb(79, 79, 112) rgb(134, 13, 108));
+            font-size: 30px;
+            font-weight: bolder;
+            transition: height width;
+             transition: 10s ease-out infinite;
+        }
+        .card4{
+  
+            margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px rgb(14, 216, 48) rgb(13, 87, 62));
+            font-size: 30px;
+            font-weight: bolder;
+            transition: height width;
+             transition: 10s ease-out infinite;
+        }
+        .card5{
+              margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px rgb(15, 133, 60) rgb(167, 19, 44));
+            font-size: 30px;
+            font-weight: bolder;
+            transition: height width;
+             transition: 10s ease-out infinite;
+        }
+        .card6{
+              margin: 14px;
+            width: 13px;
+            height: 10px;
+            padding: 15px;
+            background: linear-gradient(16px rgb(29, 167, 63) rgb(102, 26, 112));
+            font-size: 30px;
+            font-weight: bolder;
+            transition: height width;
+             transition: 10s ease-out infinite;
+        }
+        .card1:hover{
+            background: palegoldenrod;
+            width: 100px;
+            height: 100px;
+        }
+         .card2:hover{
+            background: rgb(10, 189, 34);
+            width: 100px;
+            height: 100px;
+        } 
+        .card3:hover{
+            background: rgb(238, 170, 196);
+            width: 100px;
+            height: 100px;
+        } 
+        .card4:hover{
+            background: rgb(19, 116, 24);
+            width: 100px;
+            height: 100px;
+        } 
+        .card5:hover{
+            background: rgb(20, 86, 172);
+            width: 100px;
+            height: 100px;
+        }
+         .card6:hover{
+            background: rgb(23, 209, 107);
+            width: 100px;
+            height: 100px;
+        }
